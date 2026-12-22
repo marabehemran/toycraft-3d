@@ -1,0 +1,10 @@
+.vs/
+build/
+*.user
+*.suo
+*.VC.db
+*.obj
+*.pdb
+*.ilk
+*.tlog
+FreeGlut.local.props
