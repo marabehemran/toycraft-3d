@@ -1,5 +1,7 @@
 # ToyCraft 3D
 
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat&logo=opengl&logoColor=white)
+
 A 3D toy assembly game in C++ and OpenGL. Pick up loose parts, line them up with the target and snap them into place against the clock.
 
 ![Workbench](screenshots/workbench.png)
